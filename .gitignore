@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+fonts/
+assets/
+out/
+*.pdf
+.DS_Store
+local-test*.json

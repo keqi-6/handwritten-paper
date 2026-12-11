@@ -1,0 +1,173 @@
+{
+  "page": {
+    "width": 2480,
+    "height": 3508,
+    "dpi": 300
+  },
+  "layout": {
+    "line_y": [
+      635,
+      759,
+      886,
+      1008,
+      1133,
+      1259,
+      1385,
+      1510,
+      1634,
+      1759,
+      1885,
+      2010,
+      2137,
+      2263,
+      2389,
+      2515,
+      2640,
+      2764,
+      2889,
+      3016,
+      3144
+    ],
+    "lines_per_page": 20,
+    "margin_left": 237,
+    "margin_right": 2255,
+    "char_pitch": 72.0,
+    "chars_per_line": 28,
+    "font_size": 70,
+    "ascii_width": 0.5,
+    "space_width": 0.34
+  },
+  "ink": {
+    "color": [
+      34,
+      31,
+      28
+    ],
+    "bold": 1,
+    "shear_deg": 9.0
+  },
+  "fonts": [
+    {
+      "path": "fonts/JasonHandwriting7.ttf",
+      "weight": 0.4
+    },
+    {
+      "path": "fonts/JasonHandwriting8.ttf",
+      "weight": 0.35
+    },
+    {
+      "path": "fonts/JasonHandwriting9.ttf",
+      "weight": 0.25
+    }
+  ],
+  "fallback_font": "fonts/Yozai-Regular.ttf",
+  "letterhead": {
+    "background": [
+      251,
+      250,
+      248
+    ],
+    "line_color": [
+      205,
+      28,
+      34
+    ],
+    "header_image": null,
+    "header_box": [
+      0,
+      0,
+      2480,
+      530
+    ],
+    "footer_image": null,
+    "footer_y": 3160
+  },
+  "cover": {
+    "enabled": false,
+    "template": null,
+    "template_box": [
+      0,
+      380,
+      2480,
+      640
+    ],
+    "course_title": "某某课程论文",
+    "title_font": "C:/Windows/Fonts/simsun.ttc",
+    "title_size": 96,
+    "title_y": 870,
+    "title_rule": [
+      505,
+      985,
+      1975,
+      985
+    ],
+    "fields": [
+      {
+        "label": "题　　目：",
+        "label_x": 560,
+        "value_from": "title",
+        "y": 1670,
+        "line_x0": 1000,
+        "line_x1": 2085,
+        "size": 58
+      },
+      {
+        "label": "学　　院：",
+        "label_x": 560,
+        "value": "某某学院",
+        "y": 1902,
+        "line_x0": 1000,
+        "line_x1": 2085,
+        "size": 58
+      },
+      {
+        "label": "专　　业：",
+        "label_x": 560,
+        "value": "某某专业",
+        "y": 2038,
+        "line_x0": 1000,
+        "line_x1": 2085,
+        "size": 58
+      },
+      {
+        "label": "班　　级：",
+        "label_x": 560,
+        "value": "0000000",
+        "y": 2175,
+        "line_x0": 1000,
+        "line_x1": 2085,
+        "size": 58
+      },
+      {
+        "label": "学　　号：",
+        "label_x": 560,
+        "value": "0000000000",
+        "y": 2312,
+        "line_x0": 1000,
+        "line_x1": 2085,
+        "size": 58
+      },
+      {
+        "label": "学生姓名：",
+        "label_x": 560,
+        "value": "某某",
+        "y": 2449,
+        "line_x0": 1000,
+        "line_x1": 2085,
+        "size": 58
+      },
+      {
+        "label": "任课教师：",
+        "label_x": 560,
+        "value": "某某",
+        "y": 2586,
+        "line_x0": 1000,
+        "line_x1": 2085,
+        "size": 58
+      }
+    ],
+    "date": "2026年 1月 1日",
+    "date_size": 56,
+    "date_y": 3120
+  }
+}
